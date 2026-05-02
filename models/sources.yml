@@ -6,3 +6,9 @@ sources:
       - name: orders
       - name: customers
       - name: payment
+  - name: s2
+    database: hdfc_db
+    schema: banking_schema
+    tables:
+      - name: t_tickets
+
